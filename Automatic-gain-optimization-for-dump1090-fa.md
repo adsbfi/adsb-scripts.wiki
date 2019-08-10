@@ -9,7 +9,7 @@
 ### Installation:
 
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/dump1090-fa-autogain.sh)"
+sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/dump1090-fa-autogain.sh)"
 ```
 
 ### Testing it, rough adjustment
@@ -37,5 +37,5 @@ sudo journalctl -eu dump1090-fa-autogain
 ### Removal / Deinstallation:
 
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/uninstall-dump1090-fa-autogain.sh)"
+sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/uninstall-dump1090-fa-autogain.sh)"
 ```

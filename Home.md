@@ -1,4 +1,4 @@
-Welcome to adsb-wiki!
+Welcome to adsb-scripts!
 
 * [[wiedehopf's projects]]
 

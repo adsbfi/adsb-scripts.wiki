@@ -9,7 +9,7 @@
 Paste or enter the following command:
 
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/install-dump1090-fa.sh)"
+sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/install-dump1090-fa.sh)"
 hash -r
 ```
 
@@ -43,4 +43,4 @@ dump1090-fa-set-location 50.12344 10.23429
 **Note:** If you have your location configured on flightaware, that location takes precedence!
 
 Or do it manually as described here:
-https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
+https://github.com/wiedehopf/adsb-scripts/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
