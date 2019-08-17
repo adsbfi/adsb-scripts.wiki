@@ -58,6 +58,6 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-sc
 
 ## Two different webinterfaces available:
 
-![retro](https://raw.githubusercontent.com/wiedehopf/adsb-scripts/images/screenshots/dump1090-fa-retro.png)
+![retro](https://raw.githubusercontent.com/wiedehopf/adsb-wiki/images/screenshots/dump1090-fa-retro.png)
 
-![SkyView](https://raw.githubusercontent.com/wiedehopf/adsb-scripts/images/screenshots/dump1090-fa.png)
+![SkyView](https://raw.githubusercontent.com/wiedehopf/adsb-wiki/images/screenshots/dump1090-fa.png)
