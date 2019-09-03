@@ -25,11 +25,9 @@ dump1090-fa-set-location 50.12344 10.23429
 
 **Note:** If you have your location configured on flightaware, that location takes precedence!
 
-OR:
+OR manually:
 <details><summary>expand/collapse</summary>
 <p>
-
-You can also configure your location to have the map navigate there automatically when you open the page:
 
 ```
 sudo nano /etc/default/dump1090-fa
