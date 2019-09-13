@@ -47,6 +47,11 @@ sudo systemctl restart dump1090-fa
 </p>
 </details>
 
+## Disable automatic gain optimization
+
+```
+sudo systemctl disable --now dump1090-fa-autogain.timer
+```
 
 
 ## Uninstall
