@@ -9,7 +9,8 @@ Includes the following:
 
 * [Retro interface for dump1090-fa](https://github.com/wiedehopf/dump1090-retro-html#dump1090-retro-html)
 
-* Consider trying this web interface addon: https://github.com/wiedehopf/tar1090#tar1090
+
+Consider trying this web interface addon in addition to this bundle: https://github.com/wiedehopf/tar1090#tar1090
 
 ## Install
 ```
