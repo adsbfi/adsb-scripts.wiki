@@ -1,16 +1,15 @@
 Includes the following:
 
 
-* [[Automatic installation for dump1090-fa]]
-
-* Configures fr24feed to work with dump1090-fa
+* [[Automatic installation for dump1090-fa]] (also configures fr24feed to work with dump1090-fa)
 
 * [[Automatic gain optimization for dump1090-fa]]
 
 * [Retro interface for dump1090-fa](https://github.com/wiedehopf/dump1090-retro-html#dump1090-retro-html)
 
+* [Improved interface tar1090](https://github.com/wiedehopf/tar1090#tar1090)
 
-Consider trying this web interface addon in addition to this bundle: https://github.com/wiedehopf/tar1090#tar1090
+Components can be also installed/removed separately using the install/uninstall commands to be found via the above links for the components.
 
 ## Install
 ```
