@@ -16,6 +16,9 @@ Components can be also installed/removed separately using the install/uninstall 
 sudo bash -c "$(wget -q -O - raw.githubusercontent.com/wiedehopf/adsb-scripts/master/install-complete.sh)"
 hash -r
 ```
+
+If it doesn't work, try a reboot and see if that helps :)
+
 ### Configuring location
 
 Use this command specifying latitude, then longitude:
