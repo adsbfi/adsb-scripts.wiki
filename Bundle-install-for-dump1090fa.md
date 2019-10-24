@@ -14,10 +14,10 @@ Components can be also installed/removed separately using the install/uninstall 
 ## Install
 ```
 sudo bash -c "$(wget -q -O - raw.githubusercontent.com/wiedehopf/adsb-scripts/master/install-complete.sh)"
-hash -r
+sudo reboot
 ```
 
-If it doesn't work, try a reboot and see if that helps :)
+The reboot isn't always necessary, but it might be necessary due to the udev rules.
 
 ### Configuring location
 
