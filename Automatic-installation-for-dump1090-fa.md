@@ -6,12 +6,14 @@
 
 ## Installation
 
-Paste or enter the following command:
+Paste or enter the following commands:
 
 ```
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/install-dump1090-fa.sh)"
-hash -r
+sudo reboot
 ```
+
+The reboot isn't always necessary, but it might be necessary due to the udev rules.
 
 -----
 
