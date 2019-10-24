@@ -4,7 +4,7 @@
 - makes it possible to change gain without editing a file
 - configure location easily
 
-manual alternative to this script: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
+Manual alternative to this script: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
 
 ## Installation
 
