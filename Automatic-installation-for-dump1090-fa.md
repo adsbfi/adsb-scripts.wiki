@@ -37,7 +37,7 @@ Available gain settings:
 Use this command specifying latitude, then longitude:
 
 ```
-dump1090-fa-set-location 50.12344 10.23429
+sudo dump1090-fa-set-location 50.12344 10.23429
 ```
 
 **Note:** If you have your location configured on flightaware, that location takes precedence!
