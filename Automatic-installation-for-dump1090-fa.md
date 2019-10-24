@@ -4,6 +4,8 @@
 - makes it possible to change gain without editing a file
 - configure location easily
 
+manual alternative to this script: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
+
 ## Installation
 
 Paste or enter the following commands:
@@ -45,4 +47,4 @@ sudo dump1090-fa-set-location 50.12344 10.23429
 **Note:** If you have your location configured on flightaware, that location takes precedence!
 
 Or do it manually as described here:
-https://github.com/wiedehopf/adsb-scripts/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
+https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
