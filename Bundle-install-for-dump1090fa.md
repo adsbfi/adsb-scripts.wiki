@@ -63,8 +63,10 @@ sudo systemctl disable --now dump1090-fa-autogain.timer
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/uninstall-complete.sh)"
 ```
 
-## Two different webinterfaces available:
-
+## Three different webinterfaces available:
+/tar1090
+![tar1090](https://raw.githubusercontent.com/wiedehopf/tar1090/screenshots/screenshot3.png)
+/dump1090
 ![retro](https://raw.githubusercontent.com/wiedehopf/adsb-wiki/images/screenshots/dump1090-fa-retro.png)
-
+/dump1090-fa
 ![SkyView](https://raw.githubusercontent.com/wiedehopf/adsb-wiki/images/screenshots/dump1090-fa.png)
