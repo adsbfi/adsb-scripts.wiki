@@ -1,4 +1,4 @@
-Reboot the computer when the internet can't be reached.
+Reboot the computer when the internet can't be reached for at least 6 minutes.
 
 
 ### Installation:
