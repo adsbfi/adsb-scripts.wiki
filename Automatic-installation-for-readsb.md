@@ -1,4 +1,4 @@
-# EXPERIMENTAL SCRIPT, not yet tested
+### Experimental, hasn't been tested a lot
 
 - automatically reconfigures fr24feed (if installed)
 - fixes read-only problem with pi24 image
