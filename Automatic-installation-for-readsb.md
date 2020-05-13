@@ -1,5 +1,4 @@
-### Experimental, hasn't been tested a lot
-
+## Features
 - automatically reconfigures fr24feed (if installed)
 - fixes read-only problem with pi24 image
 - installs readsb
