@@ -44,7 +44,7 @@ Use this command specifying latitude, then longitude:
 sudo readsb-set-location 50.12344 10.23429
 ```
 
-## Configure net-only and a receiver on another IP address as a data source
+## Remote data source (radarcape or similar): Configure net-only and a receiver with another IP address as a data source
 
 ```
 sudo sed -i -e 's/RECEIVER_OPTIONS.*/RECEIVER_OPTIONS="--net-only --net-connector 192.168.2.7,30005,beast_in"/' /etc/default/readsb
