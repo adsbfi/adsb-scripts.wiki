@@ -13,11 +13,6 @@ Paste or enter the following commands:
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/readsb-install.sh)"
 ```
 
-If this is a fresh image, probably needs a reboot to get going:
-```
-sudo reboot
-```
-
 
 ## Web Interface
 
