@@ -13,7 +13,6 @@ Paste or enter the following commands:
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/readsb-install.sh)"
 ```
 
-
 ## Web Interface
 
 - available at http://address-of-pi/radar
@@ -43,6 +42,12 @@ Use this command specifying latitude, then longitude:
 
 ```
 sudo readsb-set-location 50.12344 10.23429
+```
+
+## Check the log:
+
+```
+sudo journalctl -eu readsb
 ```
 
 ## Remote data source (radarcape or similar): Configure net-only and a receiver with another IP address as a data source
