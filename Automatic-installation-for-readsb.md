@@ -47,7 +47,7 @@ sudo readsb-set-location 50.12344 10.23429
 ## Check the log:
 
 ```
-sudo journalctl -eu readsb
+sudo journalctl --no-pager -u readsb
 ```
 
 ## Remote data source (radarcape or similar): Configure net-only and a receiver with another IP address as a data source
