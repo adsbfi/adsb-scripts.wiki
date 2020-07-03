@@ -25,7 +25,7 @@ Optionally add other interfaces:
 
 Command:
 ```
-sudo readsb-gain 42.1
+sudo readsb-gain 43.9
 ```
 
 Available gain settings:
