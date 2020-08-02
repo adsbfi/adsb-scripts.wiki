@@ -1,9 +1,8 @@
 ## Features
-- automatically reconfigures fr24feed (if installed)
-- fixes read-only problem with pi24 image
 - installs readsb
 - makes it possible to change gain without editing a file
 - configure location easily
+- automatically reconfigures fr24feed/rbfeeder (if installed)
 
 ## Installation
 
