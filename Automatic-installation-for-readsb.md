@@ -50,6 +50,11 @@ sudo readsb-set-location 50.12344 10.23429
 sudo journalctl --no-pager -u readsb
 ```
 
+## airspy-conf
+If you have an airspy, just run the airspy-conf script after installing readsb, DON'T add extra connection in readsb the data is fed into readsb by airspy_adsb.
+https://github.com/wiedehopf/airspy-conf#airspy-conf
+
+
 ## Remote data source (radarcape or similar): Configure net-only and a receiver with another IP address as a data source
 
 ```
@@ -58,3 +63,5 @@ sudo systemctl restart readsb
 ```
 
 Change 192.168.2.7 to the correct IP address and the port 20005 if the beast data are available on another port.
+
+DON'T connect to 127.0.0.1:30005, that will create a data loop.
