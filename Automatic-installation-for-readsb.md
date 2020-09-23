@@ -53,8 +53,8 @@ sudo journalctl --no-pager -u readsb
 ## Remote data source (radarcape or similar): Configure net-only and a receiver with another IP address as a data source
 
 ```
-sudo sed -i -e 's/RECEIVER_OPTIONS.*/RECEIVER_OPTIONS="--net-only --net-connector 192.168.2.7,30005,beast_in"/' /etc/default/readsb
+sudo sed -i -e 's/RECEIVER_OPTIONS.*/RECEIVER_OPTIONS="--net-only --net-connector 192.168.2.7,20005,beast_in"/' /etc/default/readsb
 sudo systemctl restart readsb
 ```
 
-Change 192.168.2.7 to the correct IP address and the port 30005 if the beast data are available on another port.
+Change 192.168.2.7 to the correct IP address and the port 20005 if the beast data are available on another port.
