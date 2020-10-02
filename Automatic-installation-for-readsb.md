@@ -1,5 +1,5 @@
 ## Features
-- installs readsb
+- installs wiedehopf's detached readsb fork
 - makes it possible to change gain without editing a file
 - configure location easily
 - automatically reconfigures fr24feed/rbfeeder (if installed)
@@ -49,6 +49,19 @@ sudo readsb-set-location 50.12344 10.23429
 ```
 sudo journalctl --no-pager -u readsb
 ```
+
+## Updating the aircraft DB
+
+```
+cd /tmp
+wget -O mic-protobuf.zip https://github.com/Mictronics/readsb-protobuf/archive/dev.zip                                                 
+unzip -d mic-protobuf mic-protobuf.zip
+sudo cp mic-protobuf/webapp/src/db/* /usr/share/readsb/html/db
+rm -r mic-protobuf
+```
+Note that the protobuf version we get the update DB from is the current development of readsb by Mictronics.
+This page install wiedehopfs detached fork of readsb, i would probably install the new version by Mictronics but due to no longer producing json files, it doesn't work with tar1090/graphs1090. If you don't care for those two, give Mictronics new version a try: https://github.com/Mictronics/readsb-protobuf/
+Note you'll have to compile / install yourself, no install script.
 
 ## airspy-conf
 If you have an airspy, just run the airspy-conf script after installing readsb, DON'T add extra connection in readsb the data is fed into readsb by airspy_adsb.
