@@ -50,7 +50,7 @@ sudo readsb-set-location 50.12344 10.23429
 sudo journalctl --no-pager -u readsb
 ```
 
-## Updating the aircraft DB
+## Updating the aircraft DB used by /radar
 
 ```
 cd /tmp
