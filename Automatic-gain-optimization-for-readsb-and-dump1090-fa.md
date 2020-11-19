@@ -9,7 +9,9 @@
 ### Installation:
 
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/dump1090-fa-autogain.sh)"
+wget -q -O /tmp/autogain-install.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/autogain-install.sh
+sudo bash /tmp/autogain-install.sh
+hash -r
 ```
 
 ### Testing it, rough adjustment
@@ -17,7 +19,7 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-sc
 
 Run this every 5 or 10 minutes:
 ```
-sudo /usr/local/bin/dump1090-fa-autogain
+sudo autogain1090
 ```
 
 Some errors are normal, but it should still change the gain or report that it doesn't need changing.
@@ -31,11 +33,11 @@ If there aren't many planes around this might be unreliable and you should wait 
 ### Logs / what is it doing?
 
 ```
-sudo journalctl -eu dump1090-fa-autogain
+sudo journalctl -eu autogain1090
 ```
 
 ### Removal / Deinstallation:
 
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/uninstall-dump1090-fa-autogain.sh)"
+sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/autogain-remove.sh)"
 ```
