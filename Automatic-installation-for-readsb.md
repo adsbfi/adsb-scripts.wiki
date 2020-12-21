@@ -50,19 +50,20 @@ sudo readsb-set-location 50.12344 10.23429
 sudo journalctl --no-pager -u readsb
 ```
 
-## Updating the aircraft DB used by /radar
+## Change the configuration:
 
 ```
-cd /tmp
-wget -O mic-protobuf.zip https://github.com/Mictronics/readsb-protobuf/archive/dev.zip
-rm -r readsb-protobuf-dev                                     
-unzip mic-protobuf.zip
-sudo cp -a readsb-protobuf-dev/webapp/src/db/* /usr/share/readsb/html/db
-rm -r mic-protobuf.zip readsb-protobuf-dev
+sudo nano /etc/default/readsb
 ```
-Note that the protobuf version we get the update DB from is the current development of readsb by Mictronics.
-Unfortunately readsb-protobuf does not work with tar1090/graphs1090. If you don't care for those two, give Mictronics new version a try: https://github.com/Mictronics/readsb-protobuf/
-Note you'll have to compile / install yourself, no install script.
+make changes, save with Ctrl-O and enter, exit with Ctrl-X
+then restart the service:
+```
+sudo systemctl restart readsb
+```
+For available options see:
+```
+readsb --help
+```
 
 ## airspy-conf
 If you have an airspy, just run the airspy-conf script after installing readsb, DON'T add extra connection in readsb the data is fed into readsb by airspy_adsb.
@@ -79,3 +80,18 @@ sudo systemctl restart readsb
 Change 192.168.2.7 to the correct IP address and the port 20005 if the beast data are available on another port.
 
 DON'T connect to 127.0.0.1:30005, that will create a data loop.
+
+
+## Updating the aircraft DB used by /radar
+
+```
+cd /tmp
+wget -O mic-protobuf.zip https://github.com/Mictronics/readsb-protobuf/archive/dev.zip
+rm -r readsb-protobuf-dev                                     
+unzip mic-protobuf.zip
+sudo cp -a readsb-protobuf-dev/webapp/src/db/* /usr/share/readsb/html/db
+rm -r mic-protobuf.zip readsb-protobuf-dev
+```
+Note that the protobuf version we get the update DB from is the current development of readsb by Mictronics.
+Unfortunately readsb-protobuf does not work with tar1090/graphs1090. If you don't care for those two, give Mictronics new version a try: https://github.com/Mictronics/readsb-protobuf/
+Note you'll have to compile / install yourself, no install script.
