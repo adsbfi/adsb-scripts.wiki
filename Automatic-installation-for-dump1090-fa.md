@@ -48,3 +48,15 @@ sudo dump1090-fa-set-location 50.12344 10.23429
 
 Or do it manually as described here:
 https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
+
+
+## Uninstall
+
+```
+sudo apt remove dump1090-fa
+```
+
+Note that this script might have changed the fr24feed and rbfeeder configuration.
+Those configurations won't be restored by the uninstall, you'll have to reconfigure them yourself if you want to use the builtin decoder of either of them.
+I'd recommend against that, if dump1090-fa for some reason doesn't work for you or causes issues and that's the reason for the uninstall, try readsb: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
+
