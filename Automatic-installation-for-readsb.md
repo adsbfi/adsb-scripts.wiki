@@ -14,6 +14,9 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-sc
 
 ## Uninstall
 
+Note that this script might have change the fr24feed and rbfeeder configuration.
+Those configurations won't be restored by the uninstall, you'll have to reconfigure them yourself if you want to use the builtin decoder of either of them.
+I'd recommend against that, if readsb for some reason doesn't work for you or causes issues and that's the reason for the uninstall, try dump1090-fa: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 ```
 sudo apt remove readsb
 ```
