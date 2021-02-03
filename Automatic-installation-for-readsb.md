@@ -18,7 +18,7 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-sc
 
 Optionally add other interfaces:
 - https://github.com/wiedehopf/dump1090-retro-html#installation
-- https://github.com/wiedehopf/tar1090#tar1090
+- https://github.com/wiedehopf/tar1090#tar1090 (comes with this install script, can be updated as described in that link)
 
 ## Change gain with provided helper:
 
@@ -83,18 +83,3 @@ sudo apt remove readsb
 Note that this script might have changed the fr24feed and rbfeeder configuration.
 Those configurations won't be restored by the uninstall, you'll have to reconfigure them yourself if you want to use the builtin decoder of either of them.
 I'd recommend against that, if readsb for some reason doesn't work for you or causes issues and that's the reason for the uninstall, try dump1090-fa: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
-
-
-## Updating the aircraft DB used by /radar
-
-```
-cd /tmp
-wget -O mic-protobuf.zip https://github.com/Mictronics/readsb-protobuf/archive/dev.zip
-rm -r readsb-protobuf-dev                                     
-unzip mic-protobuf.zip
-sudo cp -a readsb-protobuf-dev/webapp/src/db/* /usr/share/readsb/html/db
-rm -r mic-protobuf.zip readsb-protobuf-dev
-```
-Note that the protobuf version we get the update DB from is the current development of readsb by Mictronics.
-Unfortunately readsb-protobuf does not work with tar1090/graphs1090. If you don't care for those two, give Mictronics new version a try: https://github.com/Mictronics/readsb-protobuf/
-Note you'll have to compile / install yourself, no install script.
