@@ -32,10 +32,10 @@ Available gain settings for the typically used SDRs are:
 ```
 
 Using a gain of -10 turns on AGC (Automatic Gain Control).
----
+
 For ADS-B it results in the MAXIMUM possible gain.
 It does NOT work as its name implies.
----
+
 Due to ADS-B only being short bursts of data, it results in an effective gain of 58.
 This is more than you can set with the manual gain settings.
 (58 not being available as manual gain is a shortcoming of the rtl-sdr drivers)
