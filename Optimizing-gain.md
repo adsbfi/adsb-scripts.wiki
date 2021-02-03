@@ -24,6 +24,22 @@ After waiting at least 5 minutes you can check the percentage again using the co
 If the percentage is too high for your taste, reduce the gain, if it is too low increase it. 
 If you are unsure of what you want just aim for 5 percent.
 
+Available gain settings for the typically used SDRs are:
+```
+0.0 0.9 1.4 2.7 3.7 7.7 8.7 12.5 14.4 15.7 16.6 19.7 20.7 22.9 25.4
+28.0 29.7 32.8 33.8 36.4 37.2 38.6 40.2 42.1 43.4 43.9 44.5 48.0 49.6
+-10
+```
+
+Using a gain of -10 turns on AGC (Automatic Gain Control).
+---
+For ADS-B it results in the MAXIMUM possible gain.
+It does NOT work as its name implies.
+---
+Due to ADS-B only being short bursts of data, it results in an effective gain of 58.
+This is more than you can set with the manual gain settings.
+(58 not being available as manual gain is a shortcoming of the rtl-sdr drivers)
+
 **Repeat until the number is to your liking.** 
 
 If you don't care about losing messages from planes that are close to you and are just aiming for maximum range then you can go higher but i wouldn't recommend it, you might not get any extra range by using a higher gain. (The noise is amplified with the signal, so if the noise is "louder" than the signal no amount of gain will make you receive that signal)
