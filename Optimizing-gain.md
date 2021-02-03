@@ -1,12 +1,12 @@
 ## Automatic method
 
-[[ Automatic-gain-optimization-for-dump1090-fa ]]
+[[ Automatic-gain-optimization-for-readsb-and-dump1090-fa ]]
 
 ## Manual method
 
 **Use this command to get the percentage of strong messages:**
 ```
-awk "$(cat /run/dump1090*/stats.json| grep total | sed 's/.*accepted":\[\([0-9]*\).*strong_signals":\([0-9]*\).*/BEGIN {printf "\\nPercentage of strong messages: %.3f \\n" , \2 * 100 \/ \1}/')"
+grep -sh /run/{dump1090,dump1090-fa,readsb}/stats.json | jq '.total.local | ((.accepted | add), .strong_signals, .signal, .noise)' | xargs -n4 echo | awk '{printf "\nPercentage of strong messages: %.3f\nSignal: %.1f\nNoise: %.1f\n", $(2) * 100 / $(1), $(3), $(4)}'
 ```
 
 
