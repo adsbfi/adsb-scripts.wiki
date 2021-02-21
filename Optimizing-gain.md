@@ -18,7 +18,7 @@ If you have very occasional helicopters / small plane that fly close by but most
 
 This is just a guideline, experimenting until you actual start losing close by planes due to overloaded receiver is encouraged.
 
-If you're using graphs1090, adjusting gain so your weakest signal is between -25 to -30 dBFS usually yields similar results, again it's just a guideline.
+If you're using graphs1090, adjusting gain so your weakest signal is between -25 to -30 dBFS usually yields similar results, again it's just a guideline. In case of focus on nearby aircraft you can also go lower with the weakest signal to something like -35 dBFS.
 
 ### Now you adjust the gain:
 After waiting at least 5 minutes you can check the percentage again using the command mentioned before.
