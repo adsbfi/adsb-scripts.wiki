@@ -8,7 +8,7 @@
 ```
 grep -sh /run/{dump1090,dump1090-fa,readsb}/stats.json -e '' | jq '.total.local | ((.accepted | add), .strong_signals, .signal, .noise)' | xargs -n4 echo | awk '{printf "\nPercentage of strong messages: %.3f\nSignal: %.1f\nNoise: %.1f\n", $(2) * 100 / $(1), $(3), $(4)}'
 ```
-
+### Alternatively you can use the percentage given in graphs1090, it's the same percentage
 
 **Percentages from 0.5 to 5 are what you should be aiming for.**
 
@@ -17,6 +17,8 @@ If you live close to an airport even 10% can be an optimal value, i'd still pref
 If you have very occasional helicopters / small plane that fly close by but most other traffic is far away you might need to go for 0.5 % or even lower to make sure the close by traffic is received.
 
 This is just a guideline, experimenting until you actual start losing close by planes due to overloaded receiver is encouraged.
+
+If you're using graphs1090, adjusting gain so your weakest signal is between -25 to -30 dBFS usually yields similar results, again it's just a guideline.
 
 ### Now you adjust the gain:
 After waiting at least 5 minutes you can check the percentage again using the command mentioned before.
