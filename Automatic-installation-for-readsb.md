@@ -12,6 +12,9 @@ Paste or enter the following commands:
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/readsb-install.sh)"
 ```
 
+Don't forget to set your location as described below!
+Also consider setting the gain, if you don't know what gain to set run the script that will keep the gain automatically adjusted.
+
 ## Web Interface
 
 - available at http://address-of-pi/radar
@@ -27,6 +30,7 @@ Command:
 sudo readsb-gain 43.9
 ```
 
+Automatic gain adjustment: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
 See also: https://github.com/wiedehopf/adsb-scripts/wiki/Optimizing-gain
 
 ## Configure location
