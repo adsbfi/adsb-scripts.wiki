@@ -14,7 +14,7 @@ grep -sh /run/{dump1090,dump1090-fa,readsb}/stats.json -e '' | jq '.total.local 
 
 If you live close to an airport even 10% can be an optimal value, i'd still prefer 5% or less.
 
-If most of your traffic isn't close by but the few aircraft that are low and close are important to you, go for 0.5 % or even lower to make sure the close by traffic is received.
+If most of your traffic isn't close by but low / close by aircraft are important to you, go for 0.5 % or even lower to make sure the close by traffic is received without overload.
 
 This is just a guideline, experimenting until you actual start losing close by planes due to overloaded receiver is encouraged.
 
