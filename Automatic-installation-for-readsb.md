@@ -17,11 +17,11 @@ sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-sc
 
 ## Web Interface
 
-- available at http://address-of-pi/radar
+- available at http://address-of-pi/tar1090
+- see more about tar1090 here: https://github.com/wiedehopf/tar1090#tar1090
 
 Optionally add other interfaces:
 - https://github.com/wiedehopf/dump1090-retro-html#installation
-- https://github.com/wiedehopf/tar1090#tar1090 (comes with this install script, can be updated as described in that link)
 
 ## Changing gain:
 
