@@ -29,7 +29,7 @@ If there aren't many planes around this might be unreliable and you should wait 
 ### Configuration:
 
 - not required, will automatically adjust gain one step if required at night
-- thresholds adjustable in /etc/default/dump1090-fa-autogain
+- thresholds adjustable in /etc/default/autogain1090
 
 ### Logs / what is it doing?
 
