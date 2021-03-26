@@ -1,8 +1,9 @@
+Compile / install script for https://github.com/wiedehopf/readsb
+
 ## Features
-- installs wiedehopf's detached readsb fork
-- makes it possible to change gain without editing a file
-- configure location easily
-- automatically reconfigures fr24feed/rbfeeder (if installed)
+- installs wiedehopf's readsb (fork of readsb / dump1090-fa)
+- change gain and location using easy commands
+- automatically reconfigures fr24feed/rbfeeder so they work with this standalone decoder (if installed)
 
 ## Installation
 
