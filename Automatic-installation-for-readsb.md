@@ -42,11 +42,15 @@ Use this command specifying latitude, then longitude:
 sudo readsb-set-location 50.12344 10.23429
 ```
 
-## Check the log:
+## Issues / Check the log:
 
 ```
 sudo journalctl --no-pager -u readsb
 ```
+
+- If you have any issues, try a reboot an rerun the install script.
+- Otherwise you can open an issue here on github with the above log and the output of the install script included
+- If you would rather report the issue via discord, contact wiedehopf here: https://discord.com/invite/n9dGbkTtZm
 
 ## Change the configuration:
 
