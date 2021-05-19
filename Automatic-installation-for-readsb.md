@@ -5,7 +5,7 @@ Compile / install script for https://github.com/wiedehopf/readsb
 - change gain and location using easy commands
 - automatically reconfigures fr24feed/rbfeeder so they work with this standalone decoder (if installed)
 
-## Installation
+## Installation or Update
 
 Paste or enter the following commands:
 
