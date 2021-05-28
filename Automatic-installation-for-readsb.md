@@ -7,6 +7,14 @@ Compile / install script for https://github.com/wiedehopf/readsb
 
 ## Installation or Update
 
+If this is a fresh image and rtl-sdr stuff hasn't run on it before, start with this:
+
+```
+sudo apt update
+sudo apt install -y librtlsdr-dev librtlsdr0
+sudo reboot
+```
+
 Paste or enter the following commands:
 
 ```
