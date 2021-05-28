@@ -15,7 +15,7 @@ sudo apt install -y librtlsdr-dev librtlsdr0
 sudo reboot
 ```
 
-Paste or enter the following commands:
+To install or update readsb, run the following command to start the install script:
 
 ```
 sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/readsb-install.sh)"
