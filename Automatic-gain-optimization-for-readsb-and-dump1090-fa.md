@@ -17,9 +17,14 @@ hash -r
 ### Testing it, rough adjustment
 
 
-Run this every 5 or 10 minutes:
+Run this every 2 minutes:
 ```
 sudo autogain1090
+```
+
+Or you can run this and it will run it every 2 minutes for the next hour to find an initial gain setting:
+```
+for i in {0..30}; do sudo autogain1090; sleep 120; done
 ```
 
 Some errors are normal, but it should still change the gain or report that it doesn't need changing.
