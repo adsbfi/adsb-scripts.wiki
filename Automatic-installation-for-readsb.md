@@ -90,6 +90,7 @@ DON'T connect to 127.0.0.1:30005, that will create a data loop.
 
 ```
 sudo apt remove readsb
+sudo /usr/local/share/tar1090/uninstall.sh
 ```
 
 Note that this script might have changed the fr24feed and rbfeeder configuration.
