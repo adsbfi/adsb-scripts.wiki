@@ -49,6 +49,11 @@ sudo dump1090-fa-set-location 50.12344 10.23429
 Or do it manually as described here:
 https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
 
+## In case of issues check log:
+
+```
+sudo journalctl --no-pager -u dump1090-fa
+```
 
 ## Uninstall
 
