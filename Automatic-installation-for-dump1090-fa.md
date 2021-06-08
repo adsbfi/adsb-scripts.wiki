@@ -3,6 +3,7 @@
 - installs dump1090-fa
 - makes it possible to change gain without editing a file
 - configure location easily
+- removes other decoders (dump1090-mutability / readsb) (only one decoder can use the SDR)
 
 Manual alternative to this script: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
 
