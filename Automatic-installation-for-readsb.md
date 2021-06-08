@@ -4,6 +4,7 @@ Compile / install script for https://github.com/wiedehopf/readsb
 - installs wiedehopf's readsb (fork of readsb / dump1090-fa)
 - change gain and location using easy commands
 - automatically reconfigures fr24feed/rbfeeder so they work with this standalone decoder (if installed)
+- removes other decoders (dump1090-mutability / dump1090-fa .. local skyaware interface won't be available anymore, use /tar1090 which comes with this installation) (only one decoder can use the SDR)
 
 ## Installation or Update
 
