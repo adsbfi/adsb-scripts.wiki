@@ -12,7 +12,7 @@ Manual alternative to this script: https://github.com/wiedehopf/adsb-wiki/wiki/I
 Paste or enter the following commands:
 
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/install-dump1090-fa.sh)"
+sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/install-dump1090-fa.sh)"
 sudo reboot
 ```
 
