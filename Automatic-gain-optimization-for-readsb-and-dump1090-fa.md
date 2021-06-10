@@ -9,7 +9,7 @@
 ### Installation:
 
 ```
-wget -q -O /tmp/autogain-install.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/autogain-install.sh
+curl -L -o /tmp/autogain-install.sh https://github.com/wiedehopf/adsb-scripts/raw/master/autogain-install.sh
 sudo bash /tmp/autogain-install.sh
 hash -r
 ```
@@ -45,5 +45,5 @@ sudo journalctl -eu autogain1090
 ### Removal / Deinstallation:
 
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/autogain-remove.sh)"
+sudo bash -c "$(wget -nv -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/autogain-remove.sh)"
 ```
