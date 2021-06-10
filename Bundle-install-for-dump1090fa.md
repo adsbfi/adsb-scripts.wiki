@@ -13,7 +13,7 @@ Components can be also installed/removed separately using the install/uninstall 
 
 ## Install
 ```
-sudo bash -c "$(wget -q -O - raw.githubusercontent.com/wiedehopf/adsb-scripts/master/install-complete.sh)"
+sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/install-complete.sh)"
 sudo reboot
 ```
 
@@ -60,7 +60,7 @@ sudo systemctl disable --now dump1090-fa-autogain.timer
 
 ## Uninstall
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/uninstall-complete.sh)"
+sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/uninstall-complete.sh)"
 ```
 
 ## Three different webinterfaces available:
