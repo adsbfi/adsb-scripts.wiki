@@ -12,7 +12,7 @@ Compile / install script for https://github.com/wiedehopf/readsb
 To install or update readsb, run the following command to start the install script:
 
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/readsb-install.sh)"
+sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh)"
 sudo reboot
 ```
 
