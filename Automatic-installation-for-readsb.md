@@ -6,6 +6,8 @@ Compile / install script for https://github.com/wiedehopf/readsb
 - automatically reconfigures fr24feed/rbfeeder so they work with this standalone decoder (if installed)
 - removes other decoders (dump1090-mutability / dump1090-fa .. local skyaware interface won't be available anymore, use /tar1090 which comes with this installation) (only one decoder can use the SDR)
 
+- not for piaware sd-card installs but you can try this: https://github.com/wiedehopf/adsb-wiki/wiki/dump1090-fa-to-readsb-binary-swap
+
 ## Installation or Update
 
 
