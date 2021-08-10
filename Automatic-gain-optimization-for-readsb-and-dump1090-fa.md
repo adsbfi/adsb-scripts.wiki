@@ -9,8 +9,7 @@
 ### Installation:
 
 ```
-curl -L -o /tmp/autogain-install.sh https://github.com/wiedehopf/adsb-scripts/raw/master/autogain-install.sh
-sudo bash /tmp/autogain-install.sh
+sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/autogain-install.sh)"
 hash -r
 ```
 
