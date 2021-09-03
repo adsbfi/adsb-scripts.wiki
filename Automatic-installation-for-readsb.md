@@ -14,7 +14,7 @@ Compile / install script for https://github.com/wiedehopf/readsb
 To install or update readsb, run the following command to start the install script:
 
 ```
-sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh)"
+sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh)"
 ```
 
 - A reboot is only necessary for systems that haven't run rtl-sdr stuff before, you can omit it when updating or if you previously used a different decoder.
