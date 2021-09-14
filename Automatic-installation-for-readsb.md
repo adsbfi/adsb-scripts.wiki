@@ -8,10 +8,10 @@ Compile / install script for https://github.com/wiedehopf/readsb
 
 - not for piaware sd-card installs but you can try this: https://github.com/wiedehopf/adsb-wiki/wiki/dump1090-fa-to-readsb-binary-swap
 
-## Installation or Update
+## Installation
 
 
-To install or update readsb, run the following command to start the install script:
+To install readsb, run the following command to start the install script:
 
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh)"
@@ -20,6 +20,13 @@ sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/r
 - A reboot is only necessary for systems that haven't run rtl-sdr stuff before, you can omit it when updating or if you previously used a different decoder.
 - Don't forget to set your location as described below!
 - Don't forget to set the gain as described below!
+
+## Update
+
+Same script as installation:
+```
+sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh)"
+```
 
 ## Web Interface
 
