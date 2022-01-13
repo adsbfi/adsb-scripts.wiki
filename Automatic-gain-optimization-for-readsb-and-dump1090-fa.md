@@ -46,5 +46,5 @@ sudo journalctl -eu autogain1090
 ### Removal / Deinstallation:
 
 ```
-sudo bash -c "$(wget -nv -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/autogain-remove.sh)"
+sudo bash -c "$(wget -nv -O - https://github.com/wiedehopf/adsb-scripts/raw/master/autogain-remove.sh)"
 ```
