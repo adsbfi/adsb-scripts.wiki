@@ -1,3 +1,5 @@
+### autogain1090
+
 - only for rtl-sdr/DVB-T USB receiver, not Airspy or Beast receivers
 - at 2:45 in the morning, the gain is changed and dump1090-fa restarted
 - changes gain by one step every night, only if required
