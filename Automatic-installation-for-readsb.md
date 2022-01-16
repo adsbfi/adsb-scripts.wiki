@@ -105,3 +105,8 @@ sudo /usr/local/share/tar1090/uninstall.sh
 Note that this script might have changed the fr24feed and rbfeeder configuration.
 Those configurations won't be restored by the uninstall, you'll have to reconfigure them yourself if you want to use the builtin decoder of either of them.
 I'd recommend against that, if readsb for some reason doesn't work for you or causes issues and that's the reason for the uninstall, try dump1090-fa: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
+
+
+## bias tee
+
+https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
