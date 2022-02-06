@@ -14,7 +14,7 @@ Welcome to adsb-scripts!
 
 * [[Installing dump1090-fa]]
 
-* [[Automatic gain optimization for dump1090-fa]]
+* [[Automatic-gain-optimization-for-readsb-and-dump1090-fa]]
 
 * [[Automatic installation for dump1090-fa]]
 
@@ -22,10 +22,6 @@ Welcome to adsb-scripts!
 
 * [[Bundle install for dump1090fa]]
 
-* [[RSSI Signal Strength column for dump1090 fa webinterface]]
-
 * [[Useful items for purchase]]
 
 * [[Testing rtl-sdr USB receivers / DVB-T sticks]]
-
-* [[systemd service for mlat-client]]
