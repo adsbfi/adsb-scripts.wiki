@@ -10,6 +10,8 @@ Welcome to adsb-scripts!
 
 * [[Optimizing gain]]
 
+* [[Automatic-installation-for-readsb]]
+
 * [[Installing dump1090-fa]]
 
 * [[Automatic gain optimization for dump1090-fa]]
