@@ -33,6 +33,12 @@ sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/r
 - available at http://address-of-pi/tar1090
 - see more about tar1090 here: https://github.com/wiedehopf/tar1090#tar1090
 
+If you get Connection refused, install lighttpd:
+```
+sudo apt install -y lighttpd
+```
+Then rerun this install or the tar1090 install.
+
 Optionally add other interfaces:
 - https://github.com/wiedehopf/dump1090-retro-html#installation
 
