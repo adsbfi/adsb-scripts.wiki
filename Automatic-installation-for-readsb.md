@@ -104,7 +104,7 @@ DON'T connect to 127.0.0.1:30005, that will create a data loop.
 ## Uninstall
 
 ```
-sudo apt remove readsb
+sudo systemctl disable --now readsb
 sudo /usr/local/share/tar1090/uninstall.sh
 ```
 
