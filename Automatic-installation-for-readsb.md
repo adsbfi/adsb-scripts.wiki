@@ -116,3 +116,14 @@ I'd recommend against that, if readsb for some reason doesn't work for you or ca
 ## bias tee
 
 https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
+
+## Kernel driver is active, or device is claimed by second instance of librtlsdr.
+
+Try this to cure any kernel driver issues:
+```
+echo -e 'blacklist rtl2832\nblacklist dvb_usb_rtl28xxu\nblacklist rtl8192cu\nblacklist rtl8xxxu\n' | sudo tee /etc/modprobe.d/blacklist-rtl-sdr.conf
+sudo reboot
+```
+
+If this doesn't fix your issue, something else is using the SDR.
+If you don't know what it is, start over with a fresh Raspbian image.
