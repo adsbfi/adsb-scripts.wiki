@@ -119,7 +119,7 @@ https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
 
 ## Kernel driver is active, or device is claimed by second instance of librtlsdr.
 
-Try this to cure any kernel driver issues:
+Run these commands:
 ```
 echo -e 'blacklist rtl2832\nblacklist dvb_usb_rtl28xxu\nblacklist rtl8192cu\nblacklist rtl8xxxu\n' | sudo tee /etc/modprobe.d/blacklist-rtl-sdr.conf
 sudo reboot
