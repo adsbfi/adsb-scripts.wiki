@@ -50,6 +50,8 @@ Optionally add other interfaces:
 Manual Command:
 ```
 sudo readsb-gain 43.9
+OR
+sudo /usr/local/bin/readsb-gain 43.9
 ```
 
 ## Configure location
@@ -58,6 +60,8 @@ Use this command specifying latitude, then longitude:
 
 ```
 sudo readsb-set-location 50.12344 10.23429
+OR
+sudo /usr/local/bin/readsb-set-location 50.12344 10.23429
 ```
 
 ## Issues / Check the log:
