@@ -96,6 +96,8 @@ https://github.com/wiedehopf/airspy-conf#airspy-conf
 
 ## Remote data source (radarcape or similar): Configure net-only and a receiver with another IP address as a data source
 
+Not for the airspy ... don't just run this unless your receiver is a different computer than the one you're installing readsb on.
+
 ```
 sudo sed -i -e 's/RECEIVER_OPTIONS.*/RECEIVER_OPTIONS="--net-only --net-connector 192.168.2.7,30005,beast_in"/' /etc/default/readsb
 sudo systemctl restart readsb
