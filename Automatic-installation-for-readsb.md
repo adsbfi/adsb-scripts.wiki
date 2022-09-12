@@ -133,3 +133,11 @@ sudo reboot
 
 If this doesn't fix your issue, something else is using the SDR.
 If you don't know what it is, start over with a fresh Raspbian image.
+
+
+## Debugging memory issues
+
+```
+wget -O /tmp/readsb-install.sh https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh
+sudo bash /tmp/readsb-install.sh sanitize
+```
