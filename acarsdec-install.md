@@ -1,1 +1,0 @@
-https://github.com/adsbfi/adsb-wiki/wiki/acarsdec-install
