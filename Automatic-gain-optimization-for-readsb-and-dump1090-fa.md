@@ -10,11 +10,11 @@
 - no longer works with dump1090-fa except on the piaware image due to changed configuration
 
 
-### More info on gain: https://github.com/wiedehopf/adsb-wiki/wiki/Optimizing-gain
+### More info on gain: https://github.com/adsbfi/adsb-wiki/wiki/Optimizing-gain
 ### Installation:
 
 ```
-sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/autogain-install.sh)"
+sudo bash -c "$(curl -L -o - https://github.com/adsbfi/adsb-scripts/raw/master/autogain-install.sh)"
 hash -r
 ```
 
@@ -49,5 +49,5 @@ sudo journalctl -eu autogain1090
 ### Removal / Deinstallation:
 
 ```
-sudo bash -c "$(wget -nv -O - https://github.com/wiedehopf/adsb-scripts/raw/master/autogain-remove.sh)"
+sudo bash -c "$(wget -nv -O - https://github.com/adsbfi/adsb-scripts/raw/master/autogain-remove.sh)"
 ```
