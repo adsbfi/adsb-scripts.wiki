@@ -1,7 +1,5 @@
 Welcome to adsb-scripts!
 
-* [[wiedehopf's projects]]
-
 * [[Debug commands]]
 
 * [[RTL Bias Tee]]
@@ -18,7 +16,7 @@ Welcome to adsb-scripts!
 
 * [[Automatic installation for dump1090-fa]]
 
-* [Retro interface for dump1090-fa](https://github.com/wiedehopf/dump1090-retro-html#dump1090-retro-html)
+* [Retro interface for dump1090-fa](https://github.com/adsbfi/dump1090-retro-html#dump1090-retro-html)
 
 * [[Bundle install for dump1090fa]]
 
