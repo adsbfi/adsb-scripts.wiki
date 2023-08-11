@@ -5,15 +5,15 @@ Includes the following:
 
 * [[Automatic gain optimization for dump1090-fa]]
 
-* [Retro interface for dump1090-fa](https://github.com/wiedehopf/dump1090-retro-html#dump1090-retro-html)
+* [Retro interface for dump1090-fa](https://github.com/adsbfi/dump1090-retro-html#dump1090-retro-html)
 
-* [Improved interface tar1090](https://github.com/wiedehopf/tar1090#tar1090)
+* [Improved interface tar1090](https://github.com/adsbfi/tar1090#tar1090)
 
 Components can be also installed/removed separately using the install/uninstall commands to be found via the above links for the components.
 
 ## Install
 ```
-sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/install-complete.sh)"
+sudo bash -c "$(curl -L -o - https://github.com/adsbfi/adsb-scripts/raw/master/install-complete.sh)"
 sudo reboot
 ```
 
@@ -60,13 +60,13 @@ sudo systemctl disable --now dump1090-fa-autogain.timer
 
 ## Uninstall
 ```
-sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/uninstall-complete.sh)"
+sudo bash -c "$(curl -L -o - https://github.com/adsbfi/adsb-scripts/raw/master/uninstall-complete.sh)"
 ```
 
 ## Three different webinterfaces available:
 /tar1090
-![tar1090](https://raw.githubusercontent.com/wiedehopf/tar1090/screenshots/screenshot3.png)
+![tar1090](https://raw.githubusercontent.com/adsbfi/tar1090/screenshots/screenshot3.png)
 /dump1090
-![retro](https://raw.githubusercontent.com/wiedehopf/adsb-wiki/images/screenshots/dump1090-fa-retro.png)
+![retro](https://raw.githubusercontent.com/adsbfi/adsb-wiki/images/screenshots/dump1090-fa-retro.png)
 /dump1090-fa
-![SkyView](https://raw.githubusercontent.com/wiedehopf/adsb-wiki/images/screenshots/dump1090-fa.png)
+![SkyView](https://raw.githubusercontent.com/adsbfi/adsb-wiki/images/screenshots/dump1090-fa.png)
