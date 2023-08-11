@@ -1,2 +1,2 @@
 Moved:
-https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
+https://github.com/adsbfi/adsb-wiki/wiki/Installing-dump1090-fa
