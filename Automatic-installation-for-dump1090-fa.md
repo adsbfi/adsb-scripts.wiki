@@ -5,14 +5,14 @@
 - configure location easily
 - removes other decoders (dump1090-mutability / readsb) (only one decoder can use the SDR)
 
-Manual alternative to this script: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
+Manual alternative to this script: https://github.com/adsbfi/adsb-wiki/wiki/Installing-dump1090-fa
 
 ## Installation
 
 Paste or enter the following commands:
 
 ```
-sudo bash -c "$(curl -L -o - https://github.com/wiedehopf/adsb-scripts/raw/master/install-dump1090-fa.sh)"
+sudo bash -c "$(curl -L -o - https://github.com/adsbfi/adsb-scripts/raw/master/install-dump1090-fa.sh)"
 sudo reboot
 ```
 
@@ -48,7 +48,7 @@ sudo dump1090-fa-set-location 50.12344 10.23429
 **Note:** If you have your location configured on flightaware, that location takes precedence!
 
 Or do it manually as described here:
-https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
+https://github.com/adsbfi/adsb-wiki/wiki/Installing-dump1090-fa#4-configuring-dump1090-fa-location
 
 ## In case of issues check log:
 
@@ -64,5 +64,5 @@ sudo apt remove dump1090-fa
 
 Note that this script might have changed the fr24feed and rbfeeder configuration.
 Those configurations won't be restored by the uninstall, you'll have to reconfigure them yourself if you want to use the builtin decoder of either of them.
-I'd recommend against that, if dump1090-fa for some reason doesn't work for you or causes issues and that's the reason for the uninstall, try readsb: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
+I'd recommend against that, if dump1090-fa for some reason doesn't work for you or causes issues and that's the reason for the uninstall, try readsb: https://github.com/adsbfi/adsb-scripts/wiki/Automatic-installation-for-readsb
 
