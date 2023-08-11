@@ -1,1 +1,1 @@
-https://github.com/wiedehopf/adsb-wiki/wiki/acarsdec-install
+https://github.com/adsbfi/adsb-wiki/wiki/acarsdec-install
