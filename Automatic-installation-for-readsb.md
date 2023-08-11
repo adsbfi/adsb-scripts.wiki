@@ -1,12 +1,12 @@
-Compile / install script for https://github.com/wiedehopf/readsb
+Compile / install script for https://github.com/adsbfi/readsb
 
 ## Features
-- installs wiedehopf's readsb (fork of readsb / dump1090-fa)
+- installs readsb (fork of readsb / dump1090-fa)
 - change gain and location using easy commands
 - automatically reconfigures fr24feed/rbfeeder so they work with this standalone decoder (if installed)
 - removes other decoders (dump1090-mutability / dump1090-fa .. local skyaware interface won't be available anymore, use /tar1090 which comes with this installation) (only one decoder can use the SDR)
 
-- not for piaware sd-card installs but you can try this: https://github.com/wiedehopf/adsb-wiki/wiki/dump1090-fa-to-readsb-binary-swap
+- not for piaware sd-card installs but you can try this: https://github.com/adsbfi/adsb-wiki/wiki/dump1090-fa-to-readsb-binary-swap
 
 ## Installation
 
@@ -14,7 +14,7 @@ Compile / install script for https://github.com/wiedehopf/readsb
 To install readsb, run the following command to start the install script:
 
 ```
-sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh)"
+sudo bash -c "$(wget -O - https://github.com/adsbfi/adsb-scripts/raw/master/readsb-install.sh)"
 sudo reboot
 ```
 
@@ -26,13 +26,13 @@ sudo reboot
 
 Same script as installation:
 ```
-sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh)"
+sudo bash -c "$(wget -O - https://github.com/adsbfi/adsb-scripts/raw/master/readsb-install.sh)"
 ```
 
 ## Web Interface
 
 - available at http://address-of-pi/tar1090
-- see more about tar1090 here: https://github.com/wiedehopf/tar1090#tar1090
+- see more about tar1090 here: https://github.com/adsbfi/tar1090#tar1090
 
 If you get Connection refused, install lighttpd:
 ```
@@ -41,12 +41,12 @@ sudo apt install -y lighttpd
 Then rerun this install or the tar1090 install.
 
 Optionally add other interfaces:
-- https://github.com/wiedehopf/dump1090-retro-html#installation
+- https://github.com/adsbfi/dump1090-retro-html#installation
 
 ## Changing gain:
 
-- Automatic adjustment: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
-- Recommendations for manual adjustment: https://github.com/wiedehopf/adsb-scripts/wiki/Optimizing-gain
+- Automatic adjustment: https://github.com/adsbfi/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
+- Recommendations for manual adjustment: https://github.com/adsbfi/adsb-scripts/wiki/Optimizing-gain
 
 Manual Command:
 ```
@@ -73,7 +73,7 @@ sudo journalctl --no-pager -u readsb
 
 - If you have any issues, try a reboot an rerun the install script.
 - Otherwise you can open an issue here on github with the above log and the output of the install script included
-- If you would rather report the issue via discord, contact wiedehopf here: https://discord.gg/DxU4VG37JS
+- If you would rather report the issue via discord: https://discord.gg/jfVRF2XRwF
 
 ## Change the configuration:
 
@@ -92,7 +92,7 @@ readsb --help
 
 ## airspy-conf
 If you have an airspy, just run the airspy-conf script after installing readsb, DON'T add extra connection in readsb the data is fed into readsb by airspy_adsb.
-https://github.com/wiedehopf/airspy-conf#airspy-conf
+https://github.com/adsbfi/airspy-conf#airspy-conf
 
 
 ## Uninstall
@@ -104,12 +104,12 @@ sudo /usr/local/share/tar1090/uninstall.sh
 
 Note that this script might have changed the fr24feed and rbfeeder configuration.
 Those configurations won't be restored by the uninstall, you'll have to reconfigure them yourself if you want to use the builtin decoder of either of them.
-I'd recommend against that, if readsb for some reason doesn't work for you or causes issues and that's the reason for the uninstall, try dump1090-fa: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
+I'd recommend against that, if readsb for some reason doesn't work for you or causes issues and that's the reason for the uninstall, try dump1090-fa: https://github.com/adsbfi/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 
 
 ## bias tee
 
-https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
+https://github.com/adsbfi/adsb-wiki/wiki/RTL-Bias-Tee
 
 ## Kernel driver is active, or device is claimed by second instance of librtlsdr.
 
@@ -126,7 +126,7 @@ If you don't know what it is, start over with a fresh Raspbian image.
 ## Debugging memory issues
 
 ```
-wget -O /tmp/readsb-install.sh https://github.com/wiedehopf/adsb-scripts/raw/master/readsb-install.sh
+wget -O /tmp/readsb-install.sh https://github.com/adsbfi/adsb-scripts/raw/master/readsb-install.sh
 sudo bash /tmp/readsb-install.sh sanitize
 ```
 
