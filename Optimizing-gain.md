@@ -49,4 +49,4 @@ If most planes are far away and flying high and every few days a helicopter flie
 After you are done you can check back after a day or two to get a more precise percentage again using the command. The percentage is only reset when dump1090 is restarted.
 
 Originally posted here:
-[Thoughts on optimzing gain (FA)](https://discussions.flightaware.com/t/thoughts-on-optimizing-gain/44482)
+[Thoughts on optimizing gain (FA)](https://discussions.flightaware.com/t/thoughts-on-optimizing-gain/44482)
